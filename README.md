@@ -71,9 +71,5 @@
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=DanielPuertaBernal&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
-</p>
-
-<p align="center">
   <img src="https://raw.githubusercontent.com/DanielPuertaBernal/DanielPuertaBernal/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
 </p>
