@@ -5,22 +5,22 @@
   </picture>
 </h1>
 
-I build AI tooling, full-stack software and the servers they run on.
-I'm a Systems Engineering student at Universidad Católica de Oriente and a Software Development Technician (SENA), in Rionegro, Antioquia, Colombia.
+I build Angular and Django apps and the Linux servers they run on.
+I'm a final-semester Systems Engineering student at Universidad Católica de Oriente and a Software Development Technician (SENA), in Rionegro, Antioquia, Colombia.
 
 - `Now` IT intern at Universidad Católica de Oriente. I deploy and maintain institutional applications on Linux servers with Docker, reverse proxies, CI/CD and monitoring.
+- `Built` SIGEM, the university's system for managing spaces and maintenance, with a teammate (Angular + Django Ninja).
 - `Studying` Systems Engineering, final semester.
-- `Lately` Coding agents, local LLMs and container orchestration.
 
 ## *Focus*
 
-**AI, as a tool I use.** Coding agents with Claude, with code review, testing and persistent memory. Local LLMs with Ollama for assisted data extraction from documents. MCP workflows. Machine learning with TensorFlow and scikit-learn: a neural network that estimates salaries from the Stack Overflow survey ([estadistica-3](https://github.com/DanielPuertaBernal/estadistica-3)).
+**Full-stack development.** Angular and TypeScript on the front, REST APIs with Django and Django Ninja on the back, plus Java (Spring Boot) and Node.js; PostgreSQL and other relational databases. I gather requirements with the people who use the system, model the domain and test what I ship. Mobile with Flutter and Kotlin/Android.
 
-**Full systems.** Backend, frontend and mobile, from the domain model to the interface: Angular and TypeScript, Django and Django Ninja, Spring Boot, Node.js, PostgreSQL, Flutter. I gather requirements with the people who use the system and test what I ship.
+**DevOps and infrastructure.** Linux servers with Docker, Docker Compose and Portainer. Docker Swarm clusters with service replicas and load balancing ([laboratorio-clusters](https://github.com/DanielPuertaBernal/laboratorio-clusters)). Nginx and Caddy reverse proxies with HTTPS. CI/CD pipelines with Gitea Actions and GitHub Actions. Supporting services: MinIO for S3-compatible storage, GlitchTip for error monitoring, Windmill for automations.
 
-**The servers they run on.** Linux servers with Docker, Docker Compose and Portainer. Docker Swarm clusters with service replicas and load balancing ([laboratorio-clusters](https://github.com/DanielPuertaBernal/laboratorio-clusters)). Nginx and Caddy reverse proxies with HTTPS. CI/CD with Gitea Actions and GitHub Actions. Supporting services: MinIO for S3-compatible storage, GlitchTip for error monitoring, Windmill for automations.
+**AI, as part of the toolbox.** Not the headline: coding agents with Claude and local LLMs with Ollama to work faster, always with review and tests. MCP workflows. Machine learning with TensorFlow and scikit-learn: a neural network that estimates salaries from the Stack Overflow survey ([estadistica-3](https://github.com/DanielPuertaBernal/estadistica-3)).
 
-**Games.** Unity, and Rust with Bevy.
+**Games, on the side.** Unity, and Rust with Bevy.
 
 ## *Log*
 
