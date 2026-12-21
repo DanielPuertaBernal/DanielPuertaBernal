@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Daniel Puerta 👋</h1>
-<h3 align="center">Systems Engineering student · AI-driven software development · Universidad Católica de Oriente</h3>
+<h3 align="center">Systems Engineering student · Full-Stack (Angular + Django) &amp; DevOps · Universidad Católica de Oriente</h3>
 
 <p align="center">
   <a href="https://danielpuertabernal.github.io"><img src="https://img.shields.io/badge/Portfolio-danielpuertabernal.github.io-7AA2F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
@@ -7,34 +7,35 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=AI+agents+and+LLMs+applied+to+software;Linux+servers%2C+Docker+and+clusters;Backend%2C+frontend+and+mobile+apps;Games+with+Unity+and+Rust+%2B+Bevy" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Full-stack+apps+with+Angular+and+Django;Docker%2C+Linux+servers+and+CI%2FCD;Nginx+and+Caddy+reverse+proxies+with+HTTPS;AI+agents+and+local+LLMs+as+tools" alt="Typing SVG" />
 </p>
 
 ## 👨🏻‍💻 About me
 
-- 🎓 Systems Engineering student at **UCO** (Colombia) and intern in the university's IT department.
-- 🤖 I work with **artificial intelligence** every day: coding agents, local LLMs with **Ollama** and **MCP** workflows to automate development and business processes.
-- 🧠 I build **machine learning** models and neural networks with Python, TensorFlow and scikit-learn.
-- 🛠️ I build complete systems: backend, frontend, mobile, deployment on Linux servers with Docker, and documentation based on domain-driven design (DDD).
-- 🎮 In my free time I make games with **Unity** and **Rust + Bevy**.
+- 🎓 Final-semester Systems Engineering student at **Universidad Católica de Oriente** (Colombia) and Software Development Technician (**SENA**).
+- 🛠️ **IT intern at UCO** since July 2026: I deploy and maintain institutional applications on Linux servers with Docker, reverse proxies, CI/CD and monitoring.
+- 🏛️ I conceived and built, with a teammate, **SIGEM**, the university's system for managing spaces and maintenance (**Angular + Django Ninja**): I gathered the requirements with the department, developed the tool and integrated it with the university's databases and authentication systems.
+- 🧾 Before that, **Monitor at the Centro de Servicios Docentes** (Feb 2023 – Jun 2026), where the requirements I gathered led to SIGEM and I integrated card authentication with ESP32 and NFC, and **research assistant on COGNICARE** (Feb 2024 – Jun 2025), building a critical-reading web module.
+- 🤖 AI is part of my toolbox, not the headline: coding agents with Claude, local LLMs with Ollama and MCP workflows.
 - 📫 Reach me at **danielpuerta5789@gmail.com**.
 
-## 🤖 Artificial intelligence
+## 🧩 Full-stack development
 
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-Model_Context_Protocol-5A67D8?style=for-the-badge)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Django Ninja](https://img.shields.io/badge/Django_Ninja-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 
-- **AI agents for development:** I orchestrate coding agents with code review, testing and persistent memory.
-- **Local LLMs:** assisted data extraction from documents with models running on Ollama.
-- **Machine learning:** a neural network that estimates salaries from the Stack Overflow survey ([estadistica-3](https://github.com/DanielPuertaBernal/estadistica-3)).
+- **Frontend:** Angular and TypeScript, from the domain model to the interface.
+- **Backend:** REST APIs with Django and Django Ninja, plus Java (Spring Boot) and Node.js; PostgreSQL and other relational databases.
+- **Requirements first:** I gather requirements with the people who use the system, model the domain and test what I ship.
+- **Side projects:** [Taskline](https://github.com/DanielPuertaBernal/taskline) (desktop app in Rust), [Rumbo](https://github.com/DanielPuertaBernal/rumbo) (Android app in Flutter) and [Nagare](https://github.com/DanielPuertaBernal/nagare) (YouTube downloader in Rust).
 
-## ☁️ Servers and infrastructure
+## ☁️ DevOps and infrastructure
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
@@ -51,12 +52,24 @@
 - **CI/CD** with Gitea Actions and GitHub Actions: tests, image builds and deployments.
 - **Supporting services:** S3-compatible storage (MinIO), error monitoring (GlitchTip) and automations (Windmill).
 
+## 🤖 AI in my workflow
+
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-Model_Context_Protocol-5A67D8?style=for-the-badge)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+
+- **Coding agents (Claude)** with code review, testing and persistent memory.
+- **Local LLMs with Ollama** for assisted data extraction from documents.
+- **Machine learning:** a neural network that estimates salaries from the Stack Overflow survey ([estadistica-3](https://github.com/DanielPuertaBernal/estadistica-3)).
+
 ## 🛠 Tech stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,java,kotlin,cs,rust,cpp,qt&perline=9" alt="Languages" /><br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,spring,react,html,css,unity,androidstudio&perline=9" alt="Frameworks" /><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,docker,linux,arch,git,github,githubactions&perline=9" alt="Data and infrastructure" />
+  <img src="https://skillicons.dev/icons?i=python,ts,js,java,rust,dart,kotlin,cs,qt&perline=9" alt="Languages" /><br/>
+  <img src="https://skillicons.dev/icons?i=angular,django,spring,nodejs,flutter,react,html,css,unity&perline=9" alt="Frameworks" /><br/>
+  <img src="https://skillicons.dev/icons?i=docker,linux,nginx,githubactions,postgres,mysql,mongodb,git,arch&perline=9" alt="Data and infrastructure" />
 </p>
 
 ## 📊 GitHub stats
