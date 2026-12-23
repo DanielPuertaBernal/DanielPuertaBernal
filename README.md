@@ -11,12 +11,24 @@ I'm Daniel, a systems engineering student from Rionegro, Colombia, working acros
 
 ## Stack
 
-| | |
-| :-- | :-- |
-| **Frontend & mobile** | <img src="https://skillicons.dev/icons?i=angular,ts,js,react,html,css,tauri,flutter,dart,kotlin&perline=10" alt="Angular, TypeScript, JavaScript, React, HTML, CSS, Tauri, Flutter, Dart, Kotlin" height="40"> |
-| **Backend & data** | <img src="https://skillicons.dev/icons?i=django,py,java,spring,nodejs,rust,postgres,sqlite&perline=10" alt="Django, Python, Java, Spring, Node.js, Rust, PostgreSQL, SQLite" height="40"> |
-| **DevOps** | <img src="https://skillicons.dev/icons?i=linux,arch,docker,nginx,githubactions,bash&perline=10" alt="Linux, Arch Linux, Docker, Nginx, GitHub Actions, Bash" height="40"> |
-| **Tools & side quests** | <img src="https://skillicons.dev/icons?i=git,github,neovim,unity,cs,bevy,tensorflow,sklearn&perline=10" alt="Git, GitHub, Neovim, Unity, C#, Bevy, TensorFlow, scikit-learn" height="40"> |
+<table>
+  <tr>
+    <td><b>Frontend & mobile</b></td>
+    <td><img src="https://skillicons.dev/icons?i=angular,ts,js,react,html,css,tauri,flutter,dart,kotlin&perline=10" alt="Angular, TypeScript, JavaScript, React, HTML, CSS, Tauri, Flutter, Dart, Kotlin" height="40"></td>
+  </tr>
+  <tr>
+    <td><b>Backend & data</b></td>
+    <td><img src="https://skillicons.dev/icons?i=django,py,java,spring,nodejs,rust,postgres,sqlite&perline=10" alt="Django, Python, Java, Spring, Node.js, Rust, PostgreSQL, SQLite" height="40"></td>
+  </tr>
+  <tr>
+    <td><b>DevOps</b></td>
+    <td><img src="https://skillicons.dev/icons?i=linux,arch,docker,nginx,githubactions,bash&perline=10" alt="Linux, Arch Linux, Docker, Nginx, GitHub Actions, Bash" height="40"></td>
+  </tr>
+  <tr>
+    <td><b>Tools & side quests</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,neovim,unity,cs,bevy,tensorflow,sklearn&perline=10" alt="Git, GitHub, Neovim, Unity, C#, Bevy, TensorFlow, scikit-learn" height="40"></td>
+  </tr>
+</table>
 
 ## Servers and infrastructure
 

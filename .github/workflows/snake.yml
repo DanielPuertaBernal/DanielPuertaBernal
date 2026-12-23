@@ -51,7 +51,7 @@ jobs:
         continue-on-error: true
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&border_radius=12
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&card_width=380&theme=tokyonight&hide_border=true&border_radius=12
           path: dist/top-langs.svg
           token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
           fail_on_error: true
