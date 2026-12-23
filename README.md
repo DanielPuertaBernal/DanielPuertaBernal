@@ -9,6 +9,22 @@
 
 I'm Daniel, a systems engineering student from Rionegro, Colombia, working across **full-stack development and DevOps**. I like building software from the database all the way to the deploy, and then keeping it alive: Angular on the front, Django on the back, Docker on Linux underneath, and CI/CD gluing it together.
 
+## AI-augmented development
+
+I don't only write code by hand: I work alongside coding agents, and I stay responsible for what ships.
+
+- **Multi-agent orchestration:** several coding agents working in parallel on separate tasks, each in its own git worktree, coordinated, reviewed and merged by me.
+- **Agent skills:** reusable skills and instructions that teach agents my conventions for architecture, testing, commits and deployment.
+- **Spec first, verified always:** tasks start from a written spec, and every change is reviewed and checked by tests and CI before it merges.
+- **MCP integrations:** agents connected to documentation, code search and persistent memory through the Model Context Protocol.
+
+<p>
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code">
+  <img src="https://img.shields.io/badge/OpenAI_Codex-412991?style=for-the-badge" alt="OpenAI Codex">
+  <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot">
+  <img src="https://img.shields.io/badge/MCP-5A67D8?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol">
+</p>
+
 ## Stack
 
 <table>
