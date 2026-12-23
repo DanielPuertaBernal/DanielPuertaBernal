@@ -18,12 +18,7 @@ I don't only write code by hand: I work alongside coding agents, and I stay resp
 - **Spec first, verified always:** tasks start from a written spec, and every change is reviewed and checked by tests and CI before it merges.
 - **MCP integrations:** agents connected to documentation, code search and persistent memory through the Model Context Protocol.
 
-<p>
-  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code">
-  <img src="https://img.shields.io/badge/OpenAI_Codex-412991?style=for-the-badge" alt="OpenAI Codex">
-  <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot">
-  <img src="https://img.shields.io/badge/MCP-5A67D8?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol">
-</p>
+Day to day that means Claude Code, OpenAI Codex and GitHub Copilot, plus local models with Ollama.
 
 ## Stack
 
@@ -43,6 +38,10 @@ I don't only write code by hand: I work alongside coding agents, and I stay resp
   <tr>
     <td><b>Tools & side quests</b></td>
     <td><img src="https://skillicons.dev/icons?i=git,github,neovim,unity,cs,bevy,tensorflow,sklearn&perline=10" alt="Git, GitHub, Neovim, Unity, C#, Bevy, TensorFlow, scikit-learn" height="40"></td>
+  </tr>
+  <tr>
+    <td><b>AI &amp; agents</b></td>
+    <td><img src="assets/icons/ai-agents.svg" alt="Claude Code, OpenAI Codex, GitHub Copilot, Model Context Protocol, Ollama" height="40"></td>
   </tr>
 </table>
 
